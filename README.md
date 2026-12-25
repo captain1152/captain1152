@@ -13,7 +13,7 @@
 ### ✨ About Me
 
 - 🔥 Interested in: **Frontend(Web, App) / Backend / AI / etc**
-- 📫 Contact: **captain1152@naver.com**
+- 📫 Contact: **captain1152@cherrytree.kr**
 
 ---
 
